@@ -6,7 +6,7 @@ const Blog = () => {
     <section id="blog" className="py-20 bg-muted/30">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16 animate-fade-up">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">Blogs & Exploration</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">Writing & Deep Dives</h2>
         </div>
 
         <div className="max-w-4xl mx-auto">
@@ -16,16 +16,18 @@ const Blog = () => {
                 <FileText className="w-12 h-12 mx-auto text-accent mb-4" />
                 <h3 className="text-2xl font-bold mb-4">Long-form Essays & Explainers</h3>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  A collection of long-form essays and explainers on data, tech, economics, history, and ideas I'm curious about. Think of it as my space for research, storytelling, and breaking down complex topics into clear takeaways.
+                   I write technical blogs on Data Engineering, backend systems, cloud, and real-world building lessons - explained in a clean, practical, and beginner-friendly way.
                 </p>
               </div>
-              <Button
-                variant="outline"
-                disabled
-                className="cursor-not-allowed"
+              <a
+                href="https://blog.tusharkolte.com/"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                Coming Soon
-              </Button>
+                <Button variant="outline">
+                  Read My Blog →
+                </Button>
+              </a>
             </div>
           </div>
         </div>
