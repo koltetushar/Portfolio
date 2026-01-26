@@ -14,7 +14,7 @@ const Blog = () => {
             <div className="text-center">
               <div className="mb-6">
                <FileText className="w-12 h-12 mx-auto text-zinc-800 dark:text-zinc-200 mb-4" />
-                <h3 className="text-2xl font-bold mb-4">Long-form Essays & Explainers</h3>
+                <h3 className="text-2xl font-bold mb-4">Technical Blogs & Notes</h3>
                 <p className="text-lg text-muted-foreground leading-relaxed">
                    I write technical blogs on Data Engineering, backend systems, cloud, and real-world building lessons - explained in a clean, practical, and beginner-friendly way.
                 </p>
